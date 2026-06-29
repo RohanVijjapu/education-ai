@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education AI System</title>
+
+    <link rel="stylesheet" href="./static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎓 Education AI System</h1>
+
+        <div class="card">
+
+            <textarea
+                id="query"
+                placeholder="Ask your question..."
+            ></textarea>
+
+            <select id="mode">
+
+                <option value="teacher">
+                    Concept Teacher
+                </option>
+
+                <option value="solver">
+                    Problem Solver
+                </option>
+
+                <option value="combined">
+                    Combined AI
+                </option>
+
+            </select>
+
+            <button onclick="askAI()">
+                Ask AI
+            </button>
+
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="./static/script.js"></script>
+
+</body>
+</html>
